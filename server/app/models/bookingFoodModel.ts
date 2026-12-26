@@ -28,7 +28,7 @@ BookingFood.init(
     modelName: "BookingFood",
     tableName: "BookingFoods",
     timestamps: true,
-  }
+  },
 );
 
 export default BookingFood;
